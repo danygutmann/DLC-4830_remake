@@ -61,7 +61,7 @@ void setup() {
   //IPAddress myIP = WiFi.softAPIP();
   //delay(500);
 
-  WiFi.begin("K2-NET", "Dikt81mp!");
+  WiFi.begin("ssid", "password");
   while (WiFi.status() != WL_CONNECTED) {
     delay(200);
     Serial.print(".");
